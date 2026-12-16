@@ -32,11 +32,11 @@ Selected Vane Count	24
 Phase 1: Vane-Count Optimization
 Four straight-vane configurations were evaluated under identical structural loading conditions.
 
-Vanes	Mass (g)	Max Stress (MPa)	Max Displacement (mm)
-16:	4,783.35	302.8	0.165
-20:	4,839.69	264.5	0.146
-24:	4,896.03	245.9	0.136
-30:	4,980.54	199.9	0.128
+
+16:	Mass 4,783.35 g	 Max Stress 302.8 MPa	  Displacement 0.165 mm
+20:	Mass 4,839.69 g	  Max Stress 264.5 MPa	  Displacement 0.146 mm
+24:	Mass 4,896.03 g	 Max Stress 245.9 MPa	  Displacement 0.136 mm
+30:	Mass 4,980.54 g	  Max Stress 199.9 MPa	Displacement 0.128 mm
 Increasing vane count reduced maximum stress and displacement while increasing rotor mass.
 
 The 24-vane configuration was selected as a reasonable compromise between structural performance and mass.
@@ -64,9 +64,9 @@ However, the straight-vane rotor exhibited the lowest maximum displacement.
 
 Phase 3: Mass and Surface Area Comparison
 Configuration	Mass (g)	Surface Area (mm²)
-Straight	4,896.03	219,066.64
-Curved	4,913.96	219,775.30
-Diagonal	4,840.62	217,861.57
+Straight	4,896.03 g	219,066.64 mm²
+Curved	4,913.96 g	219,775.30 mm²
+Diagonal	4,840.62 g	217,861.57 mm²
 The diagonal-vane rotor achieved the lowest mass, approximately 1.13% lighter than the straight-vane baseline.
 
 The curved-vane rotor had the largest surface area.
@@ -82,9 +82,9 @@ Convection Coefficient: 50 W/(m²·K)
 Cooling: Exposed rotor surfaces
 Thermal Results
 Configuration	Max Temperature (K)	Min Temperature (K)	Temperature Range (K)
-Straight	387.216	379.483	7.733
-Curved	386.861	379.621	7.240
-Diagonal	386.056	379.025	7.031
+Straight	387.216K  	379.483K  	7.733K
+Curved	386.861K    	379.621K  	7.240K
+Diagonal	386.056K  	379.025K  	7.031K
 The diagonal-vane rotor produced the lowest peak steady-state temperature under the prescribed thermal conditions.
 
 Temperature differences between the three designs were relatively small.
