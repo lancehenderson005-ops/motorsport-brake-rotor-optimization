@@ -33,10 +33,10 @@ Phase 1: Vane-Count Optimization
 Four straight-vane configurations were evaluated under identical structural loading conditions.
 
 Vanes	Mass (g)	Max Stress (MPa)	Max Displacement (mm)
-16	4,783.35	302.8	0.165
-20	4,839.69	264.5	0.146
-24	4,896.03	245.9	0.136
-30	4,980.54	199.9	0.128
+16:	4,783.35	302.8	0.165
+20:	4,839.69	264.5	0.146
+24:	4,896.03	245.9	0.136
+30:	4,980.54	199.9	0.128
 Increasing vane count reduced maximum stress and displacement while increasing rotor mass.
 
 The 24-vane configuration was selected as a reasonable compromise between structural performance and mass.
